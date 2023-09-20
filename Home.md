@@ -3,3 +3,4 @@ Welcome to the Faster wiki! This is a small game made by a solo dev in Godot. Th
 
 ## Links
 - [Devlogs](/aviboddu/FasterGame/wiki/Devlogs)
+- [Documentation](/aviboddu/FasterGame/wiki/Game-Documentation)
